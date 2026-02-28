@@ -1,5 +1,5 @@
 # Task Tracker & Management API
-
+Created by Shubham Pant
 A full-featured collaborative task management backend built with **Spring Boot 3**, **PostgreSQL**, **JWT Auth**, and **WebSocket** real-time notifications — following **SOLID principles**.
 
 ---
